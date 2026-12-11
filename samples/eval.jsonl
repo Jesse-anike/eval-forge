@@ -1,1 +1,2 @@
-{"id":"faq-1","prediction":"A password should be unique.","reference":"Use a unique password."}\n{"id":"faq-2","prediction":"Enable MFA on the account.","reference":"Turn on multi-factor authentication."}\n
+{"id":"faq-1","prediction":"A password should be unique.","reference":"Use a unique password."}
+{"id":"faq-2","prediction":"Enable MFA on the account.","reference":"Turn on multi-factor authentication."}
